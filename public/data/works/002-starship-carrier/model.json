@@ -1,0 +1,2751 @@
+{
+  "id": "002-starship-carrier",
+  "title": "蝴蝶彩窗星舰",
+  "subtitle": "多彩舷窗机库 · 金色蝴蝶甲板 · 翡翠六边形舰首",
+  "date": "2026-12-19",
+  "ageLabel": "5岁",
+  "author": "小小建筑师",
+  "story": "后半段是装满圆孔舷窗、红绿大方框窗和四片粉色背鳍的立体星舰机库；前半段用几十块等边三角拼出了一只展开翅膀的金色大蝴蝶，最前端还有翡翠六边形能量核心！",
+  "photo": "photo.jpg",
+  "camera": {
+    "position": [
+      -6.8,
+      12.2,
+      14.2
+    ],
+    "target": [
+      1.1,
+      0.3,
+      0.1
+    ]
+  },
+  "steps": [
+    {
+      "step": 1,
+      "title": "搭建星舰机库舱壁与引擎",
+      "tip": "先立起 5×6 的星舰主舱壁和内部彩光隔板，在左侧装上橙色推进器，两侧装上黄色机翼挡板。"
+    },
+    {
+      "step": 2,
+      "title": "铺好彩窗甲板并立起 4 片粉色背鳍",
+      "tip": "用绿色、紫色圆孔舷窗和红、绿大方框窗铺满顶部甲板，再竖起 4 片粉色大长三角战斗背鳍。"
+    },
+    {
+      "step": 3,
+      "title": "拼出金色蝴蝶三角马赛克",
+      "tip": "从机库正前方开始，逐排拼接 6 排彩色等边三角形，把 6 块黄色三角拼成正中央的大蝴蝶！"
+    },
+    {
+      "step": 4,
+      "title": "磁吸两侧 30° 斜边彩窗护栏",
+      "tip": "沿着三角形甲板左右两条斜边，依次吸上大方框、田字窗、八角窗和实心方片，包出星舰轮廓。"
+    },
+    {
+      "step": 5,
+      "title": "装配翡翠六边形舰首与彩色光翼",
+      "tip": "在最前端用 6 块翠绿等边三角拼成正六边形核心，再沿外圈镶上黄、粉、蓝、灰彩色三角光翼！"
+    }
+  ],
+  "items": [
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_walls",
+      "groupLabel": "星舰主舱壁",
+      "type": "square",
+      "color": "#10B981",
+      "position": [
+        0,
+        0,
+        -2.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_walls",
+      "groupLabel": "星舰主舱壁",
+      "type": "square",
+      "color": "#6B5A1E",
+      "position": [
+        0,
+        0,
+        -1.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_walls",
+      "groupLabel": "星舰主舱壁",
+      "type": "square",
+      "color": "#6B5A1E",
+      "position": [
+        0,
+        0,
+        -0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_walls",
+      "groupLabel": "星舰主舱壁",
+      "type": "square",
+      "color": "#64748B",
+      "position": [
+        0,
+        0,
+        0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_walls",
+      "groupLabel": "星舰主舱壁",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        0,
+        0,
+        1.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_walls",
+      "groupLabel": "星舰主舱壁",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        0,
+        0,
+        2.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_walls",
+      "groupLabel": "星舰主舱壁",
+      "type": "square",
+      "color": "#10B981",
+      "position": [
+        -5,
+        0,
+        -2.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_walls",
+      "groupLabel": "星舰主舱壁",
+      "type": "square",
+      "color": "#8B5CF6",
+      "position": [
+        -5,
+        0,
+        -1.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_walls",
+      "groupLabel": "星舰主舱壁",
+      "type": "square",
+      "color": "#8B5CF6",
+      "position": [
+        -5,
+        0,
+        -0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_walls",
+      "groupLabel": "星舰主舱壁",
+      "type": "square",
+      "color": "#8B5CF6",
+      "position": [
+        -5,
+        0,
+        0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_walls",
+      "groupLabel": "星舰主舱壁",
+      "type": "square",
+      "color": "#8B5CF6",
+      "position": [
+        -5,
+        0,
+        1.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_walls",
+      "groupLabel": "星舰主舱壁",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        -5,
+        0,
+        2.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_walls",
+      "groupLabel": "星舰主舱壁",
+      "type": "window_circle",
+      "color": "#10B981",
+      "position": [
+        -4.5,
+        0,
+        -3
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_walls",
+      "groupLabel": "星舰主舱壁",
+      "type": "window_circle",
+      "color": "#10B981",
+      "position": [
+        -3.5,
+        0,
+        -3
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_walls",
+      "groupLabel": "星舰主舱壁",
+      "type": "window_circle",
+      "color": "#10B981",
+      "position": [
+        -2.5,
+        0,
+        -3
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_walls",
+      "groupLabel": "星舰主舱壁",
+      "type": "window_circle",
+      "color": "#10B981",
+      "position": [
+        -1.5,
+        0,
+        -3
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_walls",
+      "groupLabel": "星舰主舱壁",
+      "type": "window_circle",
+      "color": "#10B981",
+      "position": [
+        -0.5,
+        0,
+        -3
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_walls",
+      "groupLabel": "星舰主舱壁",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        -4.5,
+        0,
+        3
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_walls",
+      "groupLabel": "星舰主舱壁",
+      "type": "square",
+      "color": "#F97316",
+      "position": [
+        -3.5,
+        0,
+        3
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_walls",
+      "groupLabel": "星舰主舱壁",
+      "type": "square",
+      "color": "#4D7C0F",
+      "position": [
+        -2.5,
+        0,
+        3
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_walls",
+      "groupLabel": "星舰主舱壁",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        -1.5,
+        0,
+        3
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_walls",
+      "groupLabel": "星舰主舱壁",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        -0.5,
+        0,
+        3
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_ribs",
+      "groupLabel": "舱内光能隔板",
+      "type": "square",
+      "color": "#EF4444",
+      "position": [
+        -4,
+        0,
+        -1.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_ribs",
+      "groupLabel": "舱内光能隔板",
+      "type": "square",
+      "color": "#F97316",
+      "position": [
+        -4,
+        0,
+        -0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_ribs",
+      "groupLabel": "舱内光能隔板",
+      "type": "square",
+      "color": "#FACC15",
+      "position": [
+        -4,
+        0,
+        0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_ribs",
+      "groupLabel": "舱内光能隔板",
+      "type": "square",
+      "color": "#10B981",
+      "position": [
+        -4,
+        0,
+        1.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_ribs",
+      "groupLabel": "舱内光能隔板",
+      "type": "square",
+      "color": "#F97316",
+      "position": [
+        -3,
+        0,
+        -1.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_ribs",
+      "groupLabel": "舱内光能隔板",
+      "type": "square",
+      "color": "#FACC15",
+      "position": [
+        -3,
+        0,
+        -0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_ribs",
+      "groupLabel": "舱内光能隔板",
+      "type": "square",
+      "color": "#10B981",
+      "position": [
+        -3,
+        0,
+        0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_ribs",
+      "groupLabel": "舱内光能隔板",
+      "type": "square",
+      "color": "#EF4444",
+      "position": [
+        -3,
+        0,
+        1.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_ribs",
+      "groupLabel": "舱内光能隔板",
+      "type": "square",
+      "color": "#FACC15",
+      "position": [
+        -2,
+        0,
+        -1.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_ribs",
+      "groupLabel": "舱内光能隔板",
+      "type": "square",
+      "color": "#10B981",
+      "position": [
+        -2,
+        0,
+        -0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_ribs",
+      "groupLabel": "舱内光能隔板",
+      "type": "square",
+      "color": "#EF4444",
+      "position": [
+        -2,
+        0,
+        0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_ribs",
+      "groupLabel": "舱内光能隔板",
+      "type": "square",
+      "color": "#F97316",
+      "position": [
+        -2,
+        0,
+        1.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_ribs",
+      "groupLabel": "舱内光能隔板",
+      "type": "square",
+      "color": "#10B981",
+      "position": [
+        -1,
+        0,
+        -1.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_ribs",
+      "groupLabel": "舱内光能隔板",
+      "type": "square",
+      "color": "#EF4444",
+      "position": [
+        -1,
+        0,
+        -0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_ribs",
+      "groupLabel": "舱内光能隔板",
+      "type": "square",
+      "color": "#F97316",
+      "position": [
+        -1,
+        0,
+        0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_ribs",
+      "groupLabel": "舱内光能隔板",
+      "type": "square",
+      "color": "#FACC15",
+      "position": [
+        -1,
+        0,
+        1.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_thrusters",
+      "groupLabel": "侧翼推进引擎",
+      "type": "window_open",
+      "color": "#FACC15",
+      "position": [
+        -1,
+        0,
+        3.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_thrusters",
+      "groupLabel": "侧翼推进引擎",
+      "type": "square",
+      "color": "#F97316",
+      "position": [
+        -4,
+        0,
+        3.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_thrusters",
+      "groupLabel": "侧翼推进引擎",
+      "type": "square",
+      "color": "#F97316",
+      "position": [
+        -3,
+        0,
+        3.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_thrusters",
+      "groupLabel": "侧翼推进引擎",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        -2.5,
+        1.041,
+        4
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_thrusters",
+      "groupLabel": "侧翼推进引擎",
+      "type": "square",
+      "color": "#4D7C0F",
+      "position": [
+        -2.5,
+        0,
+        4
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_thrusters",
+      "groupLabel": "侧翼推进引擎",
+      "type": "square",
+      "color": "#4D7C0F",
+      "position": [
+        -2,
+        0,
+        3.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_thrusters",
+      "groupLabel": "侧翼推进引擎",
+      "type": "square",
+      "color": "#4D7C0F",
+      "position": [
+        -2.5,
+        0.041,
+        4
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "wing_flaps",
+      "groupLabel": "黄色侧翼护盾",
+      "type": "window_open",
+      "color": "#FACC15",
+      "position": [
+        0.2,
+        0,
+        3.5
+      ],
+      "rotationDeg": [
+        180.0004,
+        60.0001,
+        180.0004
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "wing_flaps",
+      "groupLabel": "黄色侧翼护盾",
+      "type": "window_open",
+      "color": "#FACC15",
+      "position": [
+        0.2,
+        0,
+        -3.5
+      ],
+      "rotationDeg": [
+        0,
+        60.0001,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "wing_flaps",
+      "groupLabel": "黄色侧翼护盾",
+      "type": "square",
+      "color": "#FACC15",
+      "position": [
+        -0.5,
+        0,
+        -3
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "window_circle",
+      "color": "#10B981",
+      "position": [
+        -4.5,
+        1.041,
+        -2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "window_circle",
+      "color": "#8B5CF6",
+      "position": [
+        -4.5,
+        1.041,
+        -1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "window_circle",
+      "color": "#8B5CF6",
+      "position": [
+        -4.5,
+        1.041,
+        0
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "window_circle",
+      "color": "#8B5CF6",
+      "position": [
+        -4.5,
+        1.041,
+        1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "window_circle",
+      "color": "#8B5CF6",
+      "position": [
+        -4.5,
+        1.041,
+        2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        -4.5,
+        1.041,
+        3
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "window_circle",
+      "color": "#10B981",
+      "position": [
+        -3.5,
+        1.041,
+        -2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "window_open",
+      "color": "#10B981",
+      "position": [
+        -3.5,
+        1.041,
+        -1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "window_open",
+      "color": "#10B981",
+      "position": [
+        -3.5,
+        1.041,
+        0
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "window_open",
+      "color": "#10B981",
+      "position": [
+        -3.5,
+        1.041,
+        1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "window_open",
+      "color": "#EF4444",
+      "position": [
+        -3.5,
+        1.041,
+        2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "square",
+      "color": "#64748B",
+      "position": [
+        -3.5,
+        1.041,
+        3
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "window_circle",
+      "color": "#10B981",
+      "position": [
+        -2.5,
+        1.041,
+        -2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "window_open",
+      "color": "#10B981",
+      "position": [
+        -2.5,
+        1.041,
+        -1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "window_open",
+      "color": "#10B981",
+      "position": [
+        -2.5,
+        1.041,
+        0
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "square",
+      "color": "#475569",
+      "position": [
+        -2.5,
+        1.041,
+        1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "window_open",
+      "color": "#10B981",
+      "position": [
+        -2.5,
+        1.041,
+        2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "square",
+      "color": "#64748B",
+      "position": [
+        -2.5,
+        1.041,
+        3
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "window_circle",
+      "color": "#10B981",
+      "position": [
+        -1.5,
+        1.041,
+        -2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "window_open",
+      "color": "#EF4444",
+      "position": [
+        -1.5,
+        1.041,
+        -1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "window_open",
+      "color": "#EF4444",
+      "position": [
+        -1.5,
+        1.041,
+        0
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "square",
+      "color": "#475569",
+      "position": [
+        -1.5,
+        1.041,
+        1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "window_open",
+      "color": "#10B981",
+      "position": [
+        -1.5,
+        1.041,
+        2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "square",
+      "color": "#64748B",
+      "position": [
+        -1.5,
+        1.041,
+        3
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "window_circle",
+      "color": "#10B981",
+      "position": [
+        -0.5,
+        1.041,
+        -2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "square",
+      "color": "#6B5A1E",
+      "position": [
+        -0.5,
+        1.041,
+        -1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "square",
+      "color": "#6B5A1E",
+      "position": [
+        -0.5,
+        1.041,
+        0
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "square",
+      "color": "#64748B",
+      "position": [
+        -0.5,
+        1.041,
+        1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        -0.5,
+        1.041,
+        2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "top_deck",
+      "groupLabel": "彩窗主甲板",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        -0.5,
+        1.041,
+        3
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "dorsal_fins",
+      "groupLabel": "粉色战斗背鳍",
+      "type": "iso_tri",
+      "color": "#F472B6",
+      "position": [
+        -1.035,
+        1.6129,
+        1.9083
+      ],
+      "rotationDeg": [
+        -105.0002,
+        90.0002,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "dorsal_fins",
+      "groupLabel": "粉色战斗背鳍",
+      "type": "iso_tri",
+      "color": "#F472B6",
+      "position": [
+        -3.935,
+        1.6129,
+        1.8083
+      ],
+      "rotationDeg": [
+        -105.0002,
+        90.0002,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "dorsal_fins",
+      "groupLabel": "粉色战斗背鳍",
+      "type": "iso_tri",
+      "color": "#F472B6",
+      "position": [
+        -1.035,
+        1.5824,
+        -0.1719
+      ],
+      "rotationDeg": [
+        -105.0002,
+        90.0002,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "dorsal_fins",
+      "groupLabel": "粉色战斗背鳍",
+      "type": "iso_tri",
+      "color": "#F472B6",
+      "position": [
+        -4.035,
+        1.5824,
+        -0.0719
+      ],
+      "rotationDeg": [
+        -105.0002,
+        90.0002,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#475569",
+      "position": [
+        0,
+        0.041,
+        -2.5
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#F472B6",
+      "position": [
+        0,
+        0.041,
+        -1.5
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#0EA5E9",
+      "position": [
+        0,
+        0.041,
+        -0.5
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#0EA5E9",
+      "position": [
+        0,
+        0.041,
+        0.5
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#F472B6",
+      "position": [
+        0,
+        0.041,
+        1.5
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        0,
+        0.041,
+        2.5
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        0.866,
+        0.041,
+        -2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#0EA5E9",
+      "position": [
+        0.866,
+        0.041,
+        -1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#10B981",
+      "position": [
+        0.866,
+        0.041,
+        0
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "butterfly_core",
+      "groupLabel": "金色蝴蝶图案",
+      "type": "eq_tri",
+      "color": "#FACC15",
+      "position": [
+        0.866,
+        0.041,
+        1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        0.866,
+        0.041,
+        2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#4D7C0F",
+      "position": [
+        1.7321,
+        0.041,
+        -1.5
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "butterfly_core",
+      "groupLabel": "金色蝴蝶图案",
+      "type": "eq_tri",
+      "color": "#FACC15",
+      "position": [
+        1.7321,
+        0.041,
+        -0.5
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "butterfly_core",
+      "groupLabel": "金色蝴蝶图案",
+      "type": "eq_tri",
+      "color": "#FACC15",
+      "position": [
+        1.7321,
+        0.041,
+        0.5
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#10B981",
+      "position": [
+        1.7321,
+        0.041,
+        1.5
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        2.5981,
+        0.041,
+        -1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#F472B6",
+      "position": [
+        2.5981,
+        0.041,
+        0
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#10B981",
+      "position": [
+        2.5981,
+        0.041,
+        1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#0EA5E9",
+      "position": [
+        3.4641,
+        0.041,
+        -0.5
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#10B981",
+      "position": [
+        3.4641,
+        0.041,
+        0.5
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#10B981",
+      "position": [
+        4.3301,
+        0.041,
+        0
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        0.866,
+        0.041,
+        -2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#0EA5E9",
+      "position": [
+        0.866,
+        0.041,
+        -1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#4D7C0F",
+      "position": [
+        0.866,
+        0.041,
+        0
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#0EA5E9",
+      "position": [
+        0.866,
+        0.041,
+        1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#F472B6",
+      "position": [
+        0.866,
+        0.041,
+        2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#4D7C0F",
+      "position": [
+        1.7321,
+        0.041,
+        -1.5
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#4D7C0F",
+      "position": [
+        1.7321,
+        0.041,
+        -0.5
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "butterfly_core",
+      "groupLabel": "金色蝴蝶图案",
+      "type": "eq_tri",
+      "color": "#FACC15",
+      "position": [
+        1.7321,
+        0.041,
+        0.5
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#0EA5E9",
+      "position": [
+        1.7321,
+        0.041,
+        1.5
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#4D7C0F",
+      "position": [
+        2.5981,
+        0.041,
+        -1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "butterfly_core",
+      "groupLabel": "金色蝴蝶图案",
+      "type": "eq_tri",
+      "color": "#FACC15",
+      "position": [
+        2.5981,
+        0.041,
+        0
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "butterfly_core",
+      "groupLabel": "金色蝴蝶图案",
+      "type": "eq_tri",
+      "color": "#FACC15",
+      "position": [
+        2.5981,
+        0.041,
+        1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#F472B6",
+      "position": [
+        3.4641,
+        0.041,
+        -0.5
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#F472B6",
+      "position": [
+        3.4641,
+        0.041,
+        0.5
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "triangle_mosaic",
+      "groupLabel": "舰首三角马赛克",
+      "type": "eq_tri",
+      "color": "#0EA5E9",
+      "position": [
+        4.3301,
+        0.041,
+        0
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "side_borders",
+      "groupLabel": "斜边彩窗护栏",
+      "type": "window_open",
+      "color": "#10B981",
+      "position": [
+        0.433,
+        0.041,
+        -2.75
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -30
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "side_borders",
+      "groupLabel": "斜边彩窗护栏",
+      "type": "window_grid",
+      "color": "#0EA5E9",
+      "position": [
+        1.299,
+        0.041,
+        -2.25
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -30
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "side_borders",
+      "groupLabel": "斜边彩窗护栏",
+      "type": "window_oct",
+      "color": "#10B981",
+      "position": [
+        2.1651,
+        0.041,
+        -1.75
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -30
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "side_borders",
+      "groupLabel": "斜边彩窗护栏",
+      "type": "window_open",
+      "color": "#64748B",
+      "position": [
+        3.0311,
+        0.041,
+        -1.25
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -30
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "side_borders",
+      "groupLabel": "斜边彩窗护栏",
+      "type": "square",
+      "color": "#64748B",
+      "position": [
+        3.8971,
+        0.041,
+        -0.75
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -30
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "side_borders",
+      "groupLabel": "斜边彩窗护栏",
+      "type": "window_open",
+      "color": "#10B981",
+      "position": [
+        4.7631,
+        0.041,
+        -0.25
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -30
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "side_borders",
+      "groupLabel": "斜边彩窗护栏",
+      "type": "window_open",
+      "color": "#10B981",
+      "position": [
+        0.433,
+        0.041,
+        2.75
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -150
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "side_borders",
+      "groupLabel": "斜边彩窗护栏",
+      "type": "square",
+      "color": "#F472B6",
+      "position": [
+        1.299,
+        0.041,
+        2.25
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -150
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "side_borders",
+      "groupLabel": "斜边彩窗护栏",
+      "type": "window_open",
+      "color": "#64748B",
+      "position": [
+        2.1651,
+        0.041,
+        1.75
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -150
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "side_borders",
+      "groupLabel": "斜边彩窗护栏",
+      "type": "window_open",
+      "color": "#10B981",
+      "position": [
+        3.0311,
+        0.041,
+        1.25
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -150
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "side_borders",
+      "groupLabel": "斜边彩窗护栏",
+      "type": "window_oct",
+      "color": "#10B981",
+      "position": [
+        3.8971,
+        0.041,
+        0.75
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -150
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "side_borders",
+      "groupLabel": "斜边彩窗护栏",
+      "type": "square",
+      "color": "#64748B",
+      "position": [
+        4.7631,
+        0.041,
+        0.25
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -150
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "hex_head",
+      "groupLabel": "翡翠六边形舰首",
+      "type": "eq_tri",
+      "color": "#10B981",
+      "position": [
+        6.9462,
+        0.041,
+        0.433
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        60
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "hex_head",
+      "groupLabel": "翡翠六边形舰首",
+      "type": "eq_tri",
+      "color": "#10B981",
+      "position": [
+        6.1962,
+        0.041,
+        0.866
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "hex_head",
+      "groupLabel": "翡翠六边形舰首",
+      "type": "eq_tri",
+      "color": "#10B981",
+      "position": [
+        5.4462,
+        0.041,
+        0.433
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -60
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "hex_head",
+      "groupLabel": "翡翠六边形舰首",
+      "type": "eq_tri",
+      "color": "#10B981",
+      "position": [
+        5.4462,
+        0.041,
+        -0.433
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -120
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "hex_head",
+      "groupLabel": "翡翠六边形舰首",
+      "type": "eq_tri",
+      "color": "#10B981",
+      "position": [
+        6.1962,
+        0.041,
+        -0.866
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -180
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "hex_head",
+      "groupLabel": "翡翠六边形舰首",
+      "type": "eq_tri",
+      "color": "#10B981",
+      "position": [
+        6.9462,
+        0.041,
+        -0.433
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        120
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "hex_petals",
+      "groupLabel": "舰首彩窗光翼",
+      "type": "eq_tri",
+      "color": "#FACC15",
+      "position": [
+        6.1962,
+        0.041,
+        -0.866
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "hex_petals",
+      "groupLabel": "舰首彩窗光翼",
+      "type": "eq_tri",
+      "color": "#0EA5E9",
+      "position": [
+        6.9462,
+        0.041,
+        -0.433
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -60
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "hex_petals",
+      "groupLabel": "舰首彩窗光翼",
+      "type": "eq_tri",
+      "color": "#64748B",
+      "position": [
+        6.9462,
+        0.041,
+        0.433
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -120
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "hex_petals",
+      "groupLabel": "舰首彩窗光翼",
+      "type": "eq_tri",
+      "color": "#FACC15",
+      "position": [
+        6.1962,
+        0.041,
+        0.866
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -180
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "hex_petals",
+      "groupLabel": "舰首彩窗光翼",
+      "type": "eq_tri",
+      "color": "#F472B6",
+      "position": [
+        6.4462,
+        0.041,
+        -1.299
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -60
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "hex_petals",
+      "groupLabel": "舰首彩窗光翼",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        7.4462,
+        0.041,
+        -0.433
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -120
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "hex_petals",
+      "groupLabel": "舰首彩窗光翼",
+      "type": "eq_tri",
+      "color": "#0EA5E9",
+      "position": [
+        7.1962,
+        0.041,
+        0.866
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -180
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_thrusters",
+      "groupLabel": "侧翼推进引擎",
+      "type": "square",
+      "color": "#F472B6",
+      "position": [
+        -3.5,
+        0.041,
+        4
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "hull_thrusters",
+      "groupLabel": "侧翼推进引擎",
+      "type": "square",
+      "color": "#F472B6",
+      "position": [
+        -1.5,
+        0.041,
+        4
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "hex_head",
+      "groupLabel": "翡翠六边形舰首",
+      "type": "eq_tri",
+      "color": "#EF4444",
+      "position": [
+        7.9462,
+        0.041,
+        0.433
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        60
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "hex_petals",
+      "groupLabel": "舰首彩窗光翼",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        6.4462,
+        0.041,
+        1.299
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -120
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "hex_petals",
+      "groupLabel": "舰首彩窗光翼",
+      "type": "eq_tri",
+      "color": "#0EA5E9",
+      "position": [
+        7.1962,
+        0.041,
+        -0.866
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "hex_petals",
+      "groupLabel": "舰首彩窗光翼",
+      "type": "right_tri",
+      "color": "#0EA5E9",
+      "position": [
+        5.2723,
+        0.041,
+        1.1225
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -150
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "hex_petals",
+      "groupLabel": "舰首彩窗光翼",
+      "type": "right_tri",
+      "color": "#0EA5E9",
+      "position": [
+        5.8721,
+        0.041,
+        -1.3776
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        60
+      ]
+    }
+  ]
+}

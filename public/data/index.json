@@ -4,6 +4,23 @@
   "architectName": "5岁小小建筑师",
   "works": [
     {
+      "id": "002-starship-carrier",
+      "title": "蝴蝶彩窗星舰",
+      "subtitle": "多彩舷窗机库 · 金色蝴蝶甲板 · 翡翠六边形舰首",
+      "date": "2026-12-19",
+      "ageLabel": "5岁",
+      "story": "后半段是装满圆孔舷窗、红绿大方框窗和四片粉色背鳍的立体星舰机库；前半段用几十块等边三角拼出了一只展开翅膀的金色大蝴蝶，最前端还有翡翠六边形能量核心！",
+      "tileCount": 150,
+      "photo": "data/works/002-starship-carrier/photo.jpg",
+      "accentColors": [
+        "#10B981",
+        "#FACC15",
+        "#F472B6",
+        "#0EA5E9",
+        "#8B5CF6"
+      ]
+    },
+    {
       "id": "001-rainbow-castle",
       "title": "彩虹中心大城堡",
       "subtitle": "护城河庭院 · 瞭望塔 · 阶梯彩窗金字塔",

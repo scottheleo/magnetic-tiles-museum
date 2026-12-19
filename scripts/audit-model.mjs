@@ -68,11 +68,14 @@ items.forEach((t, idx) => {
   }
 });
 
-// 3. Off-grid drift detection for standard orthogonal walls & flat squares
+// 3. Off-grid drift detection for standard orthogonal walls & axis-aligned flat squares
 items.forEach((t, idx) => {
   const [x, y, z] = t.position;
-  const [rx, ry] = t.rotationDeg || [0, 0, 0];
-  const isFlatSquare = t.type === 'square' && Math.abs(rx + 90) < 1 && Math.abs(ry) < 1;
+  const [rx, ry, rz] = t.rotationDeg || [0, 0, 0];
+  const rzMod90 = Math.abs(((rz % 90) + 90) % 90);
+  const isOrthoAngle = rzMod90 < 1 || Math.abs(rzMod90 - 90) < 1;
+  const isFlatSquare =
+    t.type === 'square' && Math.abs(rx + 90) < 1 && Math.abs(ry) < 1 && isOrthoAngle;
   const isOrthoWall =
     (t.type === 'square' || t.type.startsWith('window_')) &&
     Math.abs(rx) < 1 &&
@@ -127,9 +130,11 @@ if (flatIso.length > 1) {
   }
 }
 
-// 5. Roof triangle alignment check (eq_tri tilted ~35.26° / 54.74°)
+// 5. Roof triangle alignment check (only tilted roof eq_tri, skip flat mosaic eq_tri where rx ≈ -90°)
 items.forEach((t, idx) => {
   if (t.type !== 'eq_tri') return;
+  const [rx] = t.rotationDeg || [0, 0, 0];
+  if (Math.abs(Math.abs(rx) - 90) < 2 && t.position[1] < 0.25) return; // flat mosaic floor triangle
   const [x, y, z] = t.position;
   const distToHalfGrid = (v) => Math.abs(v * 2 - Math.round(v * 2)) / 2;
   // Standard pyramid roofs sit on integer y=1,2,... or geodesic midY≈1.7071
