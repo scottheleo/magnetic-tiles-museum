@@ -1,0 +1,2967 @@
+{
+  "id": "001-rainbow-castle",
+  "title": "彩虹中心大城堡",
+  "subtitle": "护城河庭院 · 瞭望塔 · 阶梯彩窗金字塔",
+  "date": "2026-12-19",
+  "ageLabel": "5岁",
+  "author": "小小建筑师",
+  "story": "外圈是粉红与绿灰相间的护城庭院，大三角像欢迎客人的秘密通道；四面高高的黑三角城垛守卫着城墙，最中间藏着一座像宝石一样发光的彩虹金字塔！",
+  "photo": "photo.jpg",
+  "camera": {
+    "position": [
+      -8.8,
+      8.4,
+      9.8
+    ],
+    "target": [
+      -0.2,
+      0.5,
+      0.1
+    ]
+  },
+  "steps": [
+    {
+      "step": 1,
+      "title": "铺设城堡地基与护城庭院",
+      "tip": "先在中间拼出 4×4 橙色广场，再围上一圈粉色庭院和灰绿护城河，左侧放上粉色大三角入口箭头。"
+    },
+    {
+      "step": 2,
+      "title": "立起三座外角瞭望塔",
+      "tip": "在庭院外角各搭一个 1×1 方块小塔，再盖上四片等边三角形拼成的尖屋顶。"
+    },
+    {
+      "step": 3,
+      "title": "围起 4×4 内城橙色高墙",
+      "tip": "沿着橙色广场四条边，把 16 块橙色正方形竖起来，磁吸成一圈坚固城墙。"
+    },
+    {
+      "step": 4,
+      "title": "搭好二层角楼与四面三角城垛",
+      "tip": "城墙四个拐角放上蓝、黄色直角二层墙，每面墙正中间用 4 块烟熏黑等边三角拼出双层尖顶城垛。"
+    },
+    {
+      "step": 5,
+      "title": "封顶中心彩虹宝石金字塔",
+      "tip": "在广场正中央立起 2×2 底座，上面拼 4 座彩色小金字塔、4 块倒三角和最顶端的彩窗皇冠！"
+    }
+  ],
+  "items": [
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "inner_floor",
+      "groupLabel": "内庭橙色广场",
+      "type": "square",
+      "color": "#F97316",
+      "position": [
+        -1.5,
+        0.041,
+        -1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "inner_floor",
+      "groupLabel": "内庭橙色广场",
+      "type": "square",
+      "color": "#F97316",
+      "position": [
+        -1.5,
+        0.041,
+        0
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "inner_floor",
+      "groupLabel": "内庭橙色广场",
+      "type": "square",
+      "color": "#F97316",
+      "position": [
+        -1.5,
+        0.041,
+        1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "inner_floor",
+      "groupLabel": "内庭橙色广场",
+      "type": "square",
+      "color": "#F97316",
+      "position": [
+        -1.5,
+        0.041,
+        2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "inner_floor",
+      "groupLabel": "内庭橙色广场",
+      "type": "square",
+      "color": "#F97316",
+      "position": [
+        -0.5,
+        0.041,
+        -1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "inner_floor",
+      "groupLabel": "内庭橙色广场",
+      "type": "square",
+      "color": "#F97316",
+      "position": [
+        -0.5,
+        0.041,
+        0
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "inner_floor",
+      "groupLabel": "内庭橙色广场",
+      "type": "square",
+      "color": "#F97316",
+      "position": [
+        -0.5,
+        0.041,
+        1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "inner_floor",
+      "groupLabel": "内庭橙色广场",
+      "type": "square",
+      "color": "#F97316",
+      "position": [
+        -0.5,
+        0.041,
+        2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "inner_floor",
+      "groupLabel": "内庭橙色广场",
+      "type": "square",
+      "color": "#F97316",
+      "position": [
+        0.5,
+        0.041,
+        -1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "inner_floor",
+      "groupLabel": "内庭橙色广场",
+      "type": "square",
+      "color": "#F97316",
+      "position": [
+        0.5,
+        0.041,
+        0
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "inner_floor",
+      "groupLabel": "内庭橙色广场",
+      "type": "square",
+      "color": "#F97316",
+      "position": [
+        0.5,
+        0.041,
+        1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "inner_floor",
+      "groupLabel": "内庭橙色广场",
+      "type": "square",
+      "color": "#F97316",
+      "position": [
+        0.5,
+        0.041,
+        2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "inner_floor",
+      "groupLabel": "内庭橙色广场",
+      "type": "square",
+      "color": "#F97316",
+      "position": [
+        1.5,
+        0.041,
+        -1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "inner_floor",
+      "groupLabel": "内庭橙色广场",
+      "type": "square",
+      "color": "#F97316",
+      "position": [
+        1.5,
+        0.041,
+        0
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "inner_floor",
+      "groupLabel": "内庭橙色广场",
+      "type": "square",
+      "color": "#F97316",
+      "position": [
+        1.5,
+        0.041,
+        1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "inner_floor",
+      "groupLabel": "内庭橙色广场",
+      "type": "square",
+      "color": "#F97316",
+      "position": [
+        1.5,
+        0.041,
+        2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_courtyard",
+      "groupLabel": "粉色外庭院",
+      "type": "square",
+      "color": "#F472B6",
+      "position": [
+        -1.5,
+        0.041,
+        3
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_courtyard",
+      "groupLabel": "粉色外庭院",
+      "type": "square",
+      "color": "#F472B6",
+      "position": [
+        -0.5,
+        0.041,
+        3
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_courtyard",
+      "groupLabel": "粉色外庭院",
+      "type": "square",
+      "color": "#F472B6",
+      "position": [
+        0.5,
+        0.041,
+        3
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_courtyard",
+      "groupLabel": "粉色外庭院",
+      "type": "square",
+      "color": "#F472B6",
+      "position": [
+        1.5,
+        0.041,
+        3
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_courtyard",
+      "groupLabel": "粉色外庭院",
+      "type": "square",
+      "color": "#F472B6",
+      "position": [
+        2.5,
+        0.041,
+        3
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_courtyard",
+      "groupLabel": "粉色外庭院",
+      "type": "square",
+      "color": "#F472B6",
+      "position": [
+        -2.5,
+        0.041,
+        2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_courtyard",
+      "groupLabel": "粉色外庭院",
+      "type": "square",
+      "color": "#F472B6",
+      "position": [
+        -2.5,
+        0.041,
+        1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_courtyard",
+      "groupLabel": "粉色外庭院",
+      "type": "square",
+      "color": "#F472B6",
+      "position": [
+        -2.5,
+        0.041,
+        0
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_courtyard",
+      "groupLabel": "粉色外庭院",
+      "type": "square",
+      "color": "#FACC15",
+      "position": [
+        -2.5,
+        0.041,
+        -1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#64748B",
+      "position": [
+        -1.5,
+        0.041,
+        4
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#4D7C0F",
+      "position": [
+        -0.5,
+        0.041,
+        4
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#64748B",
+      "position": [
+        0.5,
+        0.041,
+        4
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#4D7C0F",
+      "position": [
+        1.5,
+        0.041,
+        4
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#64748B",
+      "position": [
+        -3.5,
+        0.041,
+        2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#4D7C0F",
+      "position": [
+        -3.5,
+        0.041,
+        1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#64748B",
+      "position": [
+        -3.5,
+        0.041,
+        0
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#64748B",
+      "position": [
+        -3.5,
+        0.041,
+        -1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#4D7C0F",
+      "position": [
+        2.5,
+        0.041,
+        2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        2.5,
+        0.041,
+        1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#64748B",
+      "position": [
+        2.5,
+        0.041,
+        0
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#64748B",
+      "position": [
+        2.5,
+        0.041,
+        -1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#64748B",
+      "position": [
+        -1.5,
+        0.041,
+        -2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#4D7C0F",
+      "position": [
+        -0.5,
+        0.041,
+        -2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#64748B",
+      "position": [
+        0.5,
+        0.041,
+        -2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#4D7C0F",
+      "position": [
+        1.5,
+        0.041,
+        -2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "entrance_arrow",
+      "groupLabel": "四面粉色大箭头",
+      "type": "iso_tri",
+      "color": "#F472B6",
+      "position": [
+        -2.146,
+        0.123,
+        0.4839
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        75.4034
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "square",
+      "color": "#334155",
+      "position": [
+        -2.5,
+        0,
+        2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "square",
+      "color": "#334155",
+      "position": [
+        -2.5,
+        0,
+        3
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "square",
+      "color": "#334155",
+      "position": [
+        -3,
+        0,
+        2.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "square",
+      "color": "#334155",
+      "position": [
+        -2,
+        0,
+        2.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        -2.5,
+        1,
+        2
+      ],
+      "rotationDeg": [
+        -144.7356,
+        0,
+        180
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "eq_tri",
+      "color": "#B45309",
+      "position": [
+        -2,
+        1,
+        2.5
+      ],
+      "rotationDeg": [
+        -90,
+        54.7356,
+        90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        -2.5,
+        1,
+        3
+      ],
+      "rotationDeg": [
+        -35.2644,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        -3,
+        1,
+        2.5
+      ],
+      "rotationDeg": [
+        -90,
+        -54.7356,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        -2.5,
+        0,
+        -3
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        -2.5,
+        0,
+        -2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        -3,
+        0,
+        -2.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        -2,
+        0,
+        -2.5
+      ],
+      "rotationDeg": [
+        0,
+        90.0002,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        -2.5,
+        1,
+        -3
+      ],
+      "rotationDeg": [
+        -144.7349,
+        0,
+        180.0004
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        -2,
+        1,
+        -2.5
+      ],
+      "rotationDeg": [
+        -90.0002,
+        54.7347,
+        90.0002
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        -2.5,
+        1,
+        -2
+      ],
+      "rotationDeg": [
+        -35.2656,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        -3,
+        1,
+        -2.5
+      ],
+      "rotationDeg": [
+        -90.0002,
+        -54.7347,
+        -90.0002
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        2.5,
+        0,
+        2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        2.5,
+        0,
+        3
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        2,
+        0,
+        2.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        3,
+        0,
+        2.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        2.5,
+        1,
+        2
+      ],
+      "rotationDeg": [
+        -144.7356,
+        0,
+        180
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        3,
+        1,
+        2.5
+      ],
+      "rotationDeg": [
+        -90,
+        54.7356,
+        90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        2.5,
+        1,
+        3
+      ],
+      "rotationDeg": [
+        -35.2644,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        2,
+        1,
+        2.5
+      ],
+      "rotationDeg": [
+        -90,
+        -54.7356,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "inner_walls",
+      "groupLabel": "内城橙色围墙",
+      "type": "square",
+      "color": "#EA580C",
+      "position": [
+        -1.5,
+        0,
+        -2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "inner_walls",
+      "groupLabel": "内城橙色围墙",
+      "type": "square",
+      "color": "#EA580C",
+      "position": [
+        -1.5,
+        0,
+        2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "inner_walls",
+      "groupLabel": "内城橙色围墙",
+      "type": "square",
+      "color": "#EA580C",
+      "position": [
+        -0.5,
+        0,
+        -2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "inner_walls",
+      "groupLabel": "内城橙色围墙",
+      "type": "square",
+      "color": "#EA580C",
+      "position": [
+        -0.5,
+        0,
+        2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "inner_walls",
+      "groupLabel": "内城橙色围墙",
+      "type": "square",
+      "color": "#EA580C",
+      "position": [
+        0.5,
+        0,
+        -2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "inner_walls",
+      "groupLabel": "内城橙色围墙",
+      "type": "square",
+      "color": "#EA580C",
+      "position": [
+        0.5,
+        0,
+        2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "inner_walls",
+      "groupLabel": "内城橙色围墙",
+      "type": "square",
+      "color": "#EA580C",
+      "position": [
+        1.5,
+        0,
+        -2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "inner_walls",
+      "groupLabel": "内城橙色围墙",
+      "type": "square",
+      "color": "#EA580C",
+      "position": [
+        1.5,
+        0,
+        2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "inner_walls",
+      "groupLabel": "内城橙色围墙",
+      "type": "square",
+      "color": "#EA580C",
+      "position": [
+        -2,
+        0,
+        -1.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "inner_walls",
+      "groupLabel": "内城橙色围墙",
+      "type": "square",
+      "color": "#EA580C",
+      "position": [
+        2,
+        0,
+        -1.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "inner_walls",
+      "groupLabel": "内城橙色围墙",
+      "type": "square",
+      "color": "#EA580C",
+      "position": [
+        -2,
+        0,
+        -0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "inner_walls",
+      "groupLabel": "内城橙色围墙",
+      "type": "square",
+      "color": "#EA580C",
+      "position": [
+        2,
+        0,
+        -0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "inner_walls",
+      "groupLabel": "内城橙色围墙",
+      "type": "square",
+      "color": "#EA580C",
+      "position": [
+        -2,
+        0,
+        0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "inner_walls",
+      "groupLabel": "内城橙色围墙",
+      "type": "square",
+      "color": "#EA580C",
+      "position": [
+        2,
+        0,
+        0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "inner_walls",
+      "groupLabel": "内城橙色围墙",
+      "type": "square",
+      "color": "#EA580C",
+      "position": [
+        -2,
+        0,
+        1.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 3,
+      "group": "inner_walls",
+      "groupLabel": "内城橙色围墙",
+      "type": "square",
+      "color": "#EA580C",
+      "position": [
+        2,
+        0,
+        1.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "corner_battlements",
+      "groupLabel": "二层彩窗角楼",
+      "type": "square",
+      "color": "#0EA5E9",
+      "position": [
+        -1.5,
+        1,
+        -2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "corner_battlements",
+      "groupLabel": "二层彩窗角楼",
+      "type": "square",
+      "color": "#0EA5E9",
+      "position": [
+        -2,
+        1,
+        -1.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "corner_battlements",
+      "groupLabel": "二层彩窗角楼",
+      "type": "square",
+      "color": "#0EA5E9",
+      "position": [
+        -1.5,
+        1,
+        2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "corner_battlements",
+      "groupLabel": "二层彩窗角楼",
+      "type": "square",
+      "color": "#0EA5E9",
+      "position": [
+        -2,
+        1,
+        1.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "corner_battlements",
+      "groupLabel": "二层彩窗角楼",
+      "type": "square",
+      "color": "#0EA5E9",
+      "position": [
+        1.5,
+        1,
+        2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "corner_battlements",
+      "groupLabel": "二层彩窗角楼",
+      "type": "square",
+      "color": "#0EA5E9",
+      "position": [
+        2,
+        1,
+        1.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "corner_battlements",
+      "groupLabel": "二层彩窗角楼",
+      "type": "square",
+      "color": "#0EA5E9",
+      "position": [
+        1.5,
+        1,
+        -2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "corner_battlements",
+      "groupLabel": "二层彩窗角楼",
+      "type": "square",
+      "color": "#0EA5E9",
+      "position": [
+        2,
+        1,
+        -1.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "triangle_gables",
+      "groupLabel": "四面三角城垛",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        -0.5,
+        1,
+        2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "triangle_gables",
+      "groupLabel": "四面三角城垛",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        0.5,
+        1,
+        2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "triangle_gables",
+      "groupLabel": "四面三角城垛",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        0,
+        1.866,
+        2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        180
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "triangle_gables",
+      "groupLabel": "四面三角城垛",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        0,
+        1.866,
+        2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "triangle_gables",
+      "groupLabel": "四面三角城垛",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        -0.5,
+        1,
+        -2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "triangle_gables",
+      "groupLabel": "四面三角城垛",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        0.5,
+        1,
+        -2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "triangle_gables",
+      "groupLabel": "四面三角城垛",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        0,
+        1.866,
+        -2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        180
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "triangle_gables",
+      "groupLabel": "四面三角城垛",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        0,
+        1.866,
+        -2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "triangle_gables",
+      "groupLabel": "四面三角城垛",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        -2,
+        1,
+        -0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "triangle_gables",
+      "groupLabel": "四面三角城垛",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        -2,
+        1,
+        0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "triangle_gables",
+      "groupLabel": "四面三角城垛",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        -2,
+        1.866,
+        0
+      ],
+      "rotationDeg": [
+        180,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "triangle_gables",
+      "groupLabel": "四面三角城垛",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        -2,
+        1.866,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "triangle_gables",
+      "groupLabel": "四面三角城垛",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        2,
+        1,
+        -0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "triangle_gables",
+      "groupLabel": "四面三角城垛",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        2,
+        1,
+        0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "triangle_gables",
+      "groupLabel": "四面三角城垛",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        2,
+        1.866,
+        0
+      ],
+      "rotationDeg": [
+        180,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 4,
+      "group": "triangle_gables",
+      "groupLabel": "四面三角城垛",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        2,
+        1.866,
+        0
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pedestal",
+      "groupLabel": "中心金字塔底座",
+      "type": "square",
+      "color": "#F59E0B",
+      "position": [
+        -0.5,
+        0,
+        -1
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pedestal",
+      "groupLabel": "中心金字塔底座",
+      "type": "square",
+      "color": "#F59E0B",
+      "position": [
+        -0.5,
+        0,
+        1
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pedestal",
+      "groupLabel": "中心金字塔底座",
+      "type": "square",
+      "color": "#F59E0B",
+      "position": [
+        0.5,
+        0,
+        -1
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pedestal",
+      "groupLabel": "中心金字塔底座",
+      "type": "square",
+      "color": "#F59E0B",
+      "position": [
+        0.5,
+        0,
+        1
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pedestal",
+      "groupLabel": "中心金字塔底座",
+      "type": "square",
+      "color": "#F59E0B",
+      "position": [
+        -1,
+        0,
+        -0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pedestal",
+      "groupLabel": "中心金字塔底座",
+      "type": "square",
+      "color": "#F59E0B",
+      "position": [
+        1,
+        0,
+        -0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pedestal",
+      "groupLabel": "中心金字塔底座",
+      "type": "square",
+      "color": "#F59E0B",
+      "position": [
+        -1,
+        0,
+        0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pedestal",
+      "groupLabel": "中心金字塔底座",
+      "type": "square",
+      "color": "#F59E0B",
+      "position": [
+        1,
+        0,
+        0.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#FACC15",
+      "position": [
+        -0.5,
+        1,
+        -1
+      ],
+      "rotationDeg": [
+        -144.7356,
+        0,
+        180
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#FACC15",
+      "position": [
+        0,
+        1,
+        -0.5
+      ],
+      "rotationDeg": [
+        -90,
+        54.7356,
+        90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#FACC15",
+      "position": [
+        -0.5,
+        1,
+        0
+      ],
+      "rotationDeg": [
+        -35.2644,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#FACC15",
+      "position": [
+        -1,
+        1,
+        -0.5
+      ],
+      "rotationDeg": [
+        -90,
+        -54.7356,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#10B981",
+      "position": [
+        0.5,
+        1,
+        -1
+      ],
+      "rotationDeg": [
+        -144.7356,
+        0,
+        180
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#10B981",
+      "position": [
+        1,
+        1,
+        -0.5
+      ],
+      "rotationDeg": [
+        -90,
+        54.7356,
+        90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#10B981",
+      "position": [
+        0.5,
+        1,
+        0
+      ],
+      "rotationDeg": [
+        -35.2644,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#10B981",
+      "position": [
+        0,
+        1,
+        -0.5
+      ],
+      "rotationDeg": [
+        -90,
+        -54.7356,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#F472B6",
+      "position": [
+        -0.5,
+        1,
+        0
+      ],
+      "rotationDeg": [
+        -144.7356,
+        0,
+        180
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#F472B6",
+      "position": [
+        0,
+        1,
+        0.5
+      ],
+      "rotationDeg": [
+        -90,
+        54.7356,
+        90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#F472B6",
+      "position": [
+        -0.5,
+        1,
+        1
+      ],
+      "rotationDeg": [
+        -35.2644,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#F472B6",
+      "position": [
+        -1,
+        1,
+        0.5
+      ],
+      "rotationDeg": [
+        -90,
+        -54.7356,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#0EA5E9",
+      "position": [
+        0.5,
+        1,
+        0
+      ],
+      "rotationDeg": [
+        -144.7356,
+        0,
+        180
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#0EA5E9",
+      "position": [
+        1,
+        1,
+        0.5
+      ],
+      "rotationDeg": [
+        -90,
+        54.7356,
+        90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#0EA5E9",
+      "position": [
+        0.5,
+        1,
+        1
+      ],
+      "rotationDeg": [
+        -35.2644,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#0EA5E9",
+      "position": [
+        0,
+        1,
+        0.5
+      ],
+      "rotationDeg": [
+        -90,
+        -54.7356,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#0EA5E9",
+      "position": [
+        0,
+        1.7071,
+        -0.5
+      ],
+      "rotationDeg": [
+        -144.7356,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#F472B6",
+      "position": [
+        0.5,
+        1.7071,
+        0
+      ],
+      "rotationDeg": [
+        -90,
+        54.7356,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#FACC15",
+      "position": [
+        0,
+        1.7071,
+        0.5
+      ],
+      "rotationDeg": [
+        -35.2644,
+        0,
+        180
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#F97316",
+      "position": [
+        -0.5,
+        1.7071,
+        0
+      ],
+      "rotationDeg": [
+        -90,
+        -54.7356,
+        90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#0EA5E9",
+      "position": [
+        0,
+        1.7071,
+        -0.5
+      ],
+      "rotationDeg": [
+        -144.7356,
+        0,
+        180
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#FACC15",
+      "position": [
+        0.5,
+        1.7071,
+        0
+      ],
+      "rotationDeg": [
+        -90,
+        54.7356,
+        90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#F472B6",
+      "position": [
+        0,
+        1.7071,
+        0.5
+      ],
+      "rotationDeg": [
+        -35.2644,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 5,
+      "group": "center_pyramid",
+      "groupLabel": "中心彩虹金字塔",
+      "type": "eq_tri",
+      "color": "#10B981",
+      "position": [
+        -0.5,
+        1.7071,
+        0
+      ],
+      "rotationDeg": [
+        -90,
+        -54.7356,
+        -90
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "entrance_arrow",
+      "groupLabel": "四面粉色大箭头",
+      "type": "iso_tri",
+      "color": "#F472B6",
+      "position": [
+        -2.146,
+        0.123,
+        -0.4839
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        104.5966
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#64748B",
+      "position": [
+        2.5,
+        0.041,
+        -2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#4D7C0F",
+      "position": [
+        3.5,
+        0.041,
+        2
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        3.5,
+        0.041,
+        1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#64748B",
+      "position": [
+        3.5,
+        0.041,
+        0
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#64748B",
+      "position": [
+        3.5,
+        0.041,
+        -1
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#64748B",
+      "position": [
+        -1.5,
+        0.041,
+        -3
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#4D7C0F",
+      "position": [
+        -0.5,
+        0.041,
+        -3
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#64748B",
+      "position": [
+        0.5,
+        0.041,
+        -3
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "outer_moat",
+      "groupLabel": "灰绿护城外圈",
+      "type": "square",
+      "color": "#4D7C0F",
+      "position": [
+        1.5,
+        0.041,
+        -3
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "entrance_arrow",
+      "groupLabel": "四面粉色大箭头",
+      "type": "iso_tri",
+      "color": "#F472B6",
+      "position": [
+        2.146,
+        0.123,
+        -0.4839
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -104.5966
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "entrance_arrow",
+      "groupLabel": "四面粉色大箭头",
+      "type": "iso_tri",
+      "color": "#F472B6",
+      "position": [
+        2.146,
+        0.123,
+        0.4839
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -75.4034
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "entrance_arrow",
+      "groupLabel": "四面粉色大箭头",
+      "type": "iso_tri",
+      "color": "#F472B6",
+      "position": [
+        0.4839,
+        0.123,
+        2.146
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        165.4034
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "entrance_arrow",
+      "groupLabel": "四面粉色大箭头",
+      "type": "iso_tri",
+      "color": "#F472B6",
+      "position": [
+        -0.4839,
+        0.123,
+        2.146
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -165.4034
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "entrance_arrow",
+      "groupLabel": "四面粉色大箭头",
+      "type": "iso_tri",
+      "color": "#F472B6",
+      "position": [
+        -0.4839,
+        0.123,
+        -2.146
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        -14.5966
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 1,
+      "group": "entrance_arrow",
+      "groupLabel": "四面粉色大箭头",
+      "type": "iso_tri",
+      "color": "#F472B6",
+      "position": [
+        0.4839,
+        0.123,
+        -2.146
+      ],
+      "rotationDeg": [
+        -90,
+        0,
+        14.5966
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        2.5,
+        0,
+        -3
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        2.5,
+        0,
+        -2
+      ],
+      "rotationDeg": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        2,
+        0,
+        -2.5
+      ],
+      "rotationDeg": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "square",
+      "color": "#B45309",
+      "position": [
+        3,
+        0,
+        -2.5
+      ],
+      "rotationDeg": [
+        0,
+        90.0002,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        2.5,
+        1,
+        -3
+      ],
+      "rotationDeg": [
+        -144.7349,
+        0,
+        180.0004
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        3,
+        1,
+        -2.5
+      ],
+      "rotationDeg": [
+        -90.0002,
+        54.7347,
+        90.0002
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        2.5,
+        1,
+        -2
+      ],
+      "rotationDeg": [
+        -35.2656,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "tile",
+      "step": 2,
+      "group": "watchtowers",
+      "groupLabel": "外角瞭望小塔",
+      "type": "eq_tri",
+      "color": "#334155",
+      "position": [
+        2,
+        1,
+        -2.5
+      ],
+      "rotationDeg": [
+        -90.0002,
+        -54.7347,
+        -90.0002
+      ]
+    }
+  ]
+}

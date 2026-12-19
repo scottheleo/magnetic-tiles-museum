@@ -1,0 +1,24 @@
+{
+  "museumName": "小小建筑师 · 磁力片博物馆",
+  "museumSubtitle": "把每一次天马行空的搭建，珍藏成会发光的 3D 彩窗记忆",
+  "architectName": "5岁小小建筑师",
+  "works": [
+    {
+      "id": "001-rainbow-castle",
+      "title": "彩虹中心大城堡",
+      "subtitle": "护城河庭院 · 瞭望塔 · 阶梯彩窗金字塔",
+      "date": "2026-12-19",
+      "ageLabel": "5岁",
+      "story": "外圈是粉红与绿灰相间的护城庭院，大三角像欢迎客人的秘密通道；四面高高的黑三角城垛守卫着城墙，最中间藏着一座像宝石一样发光的彩虹金字塔！",
+      "tileCount": 162,
+      "photo": "data/works/001-rainbow-castle/photo.jpg",
+      "accentColors": [
+        "#F472B6",
+        "#F97316",
+        "#0EA5E9",
+        "#10B981",
+        "#FACC15"
+      ]
+    }
+  ]
+}
